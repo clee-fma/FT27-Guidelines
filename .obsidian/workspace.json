@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Brand Guidelines Draft 03.md",
+                "file": "Untitled.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Brand Guidelines Draft 03"
+              "title": "Untitled"
             }
           }
         ],
@@ -190,7 +190,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Brand Guidelines Draft 03.md",
+                "file": "Untitled.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -205,7 +205,7 @@
             "state": {
               "type": "footnotes",
               "state": {
-                "file": "Brand Guidelines Draft 03.md"
+                "file": "Untitled.md"
               },
               "icon": "lucide-file-signature",
               "title": "Footnotes"
@@ -222,7 +222,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -243,8 +243,9 @@
   },
   "active": "60e566e452bd41a6",
   "lastOpenFiles": [
-    "2026-12-17.md",
     "Brand Guidelines Draft 03.md",
+    "Untitled.md",
+    "2026-12-17.md",
     "Brand Guidelines Draft 02.md",
     "Brand Guidelines Draft 01.md",
     "CONTEXT.md",

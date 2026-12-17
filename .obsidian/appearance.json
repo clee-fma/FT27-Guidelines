@@ -1,3 +1,6 @@
 {
-  "showRibbon": false
+  "showRibbon": true,
+  "cssTheme": "Border",
+  "accentColor": "",
+  "translucency": true
 }

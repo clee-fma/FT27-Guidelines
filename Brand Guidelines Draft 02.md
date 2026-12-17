@@ -22,9 +22,9 @@ FABTECH's key strength is that it happens in person. The future of manufacturing
 Metal manufacturing's newest technology, greatest innovations, and latest ideas all come together once a year. Most attendees come to the show to see the technology our exhibitors have to offer.
 
 ## 00.3 Logo
-The FABTECH logo is unchanged from previous years, and so are its clearance and contrast rules.
+The FABTECH logo is unchanged from previous years, and so are its clearance and contrast rules. It appears here for reference and to point out the angles of the mark, which later sections refer to.
 
-It appears here for reference and to point out the angles of the mark, which later sections refer to.
+Fig 01. (Logo on top of a gridded plain) The angles of the logo mark (24° and 53°) are echoed throughout the brand.
 
 ---
 # 01. Color
@@ -152,43 +152,36 @@ Leading below is given as space added to the type size. "+2–5 pt" on 10 pt typ
 	* Font: Satoshi Variable or Space Mono, in whatever weight reads best
 	* Alignment: Any, even justified
 	* Leading: +1–3 pt
-
-> [!question] Editor
-> 1. Hero tracking was listed as "−20 (−.015em)." −20 tracking is −0.02em. Which is right?
-> 2. The hero supporting text listed CTRS 40, but the FT Compressed CT Regular preset is CTRS 50. I pointed heroes at the preset. Confirm, or add a separate preset if 40 is intentional.
-
 ### 02.3.2 Variable Fonts
 Science Gothic and Satoshi Variable are variable fonts. Instead of a fixed set of weights, you can set any value along a range (weight usually runs 100–900).
 
 For Satoshi Variable, stick to the presets: Regular (400), Medium (500), Bold (700), and Black (900).
 
-Science Gothic has four variable axes: slant, width, weight, and CTRS. For consistency, use these presets. Slant is 0 for all of them.
+Science Gothic has four variable axes: slant, width, weight, and CTRS (contrast). For consistency, use these presets. Slant is 0 for all of them.
 
-| Preset | Width | Weight | CTRS |
-| --- | --- | --- | --- |
-| FT Compressed Regular | 50 | 400 | 0 |
-| FT Compressed Bold | 50 | 600 | 0 |
-| FT Compressed CT Regular | 50 | 400 | 50 |
-| FT Compressed CT Bold | 50 | 400 | 50 |
-| FT Extended Light | 150 | 300 | 0 |
-| FT Extended Bold | 150 | 600 | 0 |
+| Preset                   | Width | Weight | CTRS |
+| ------------------------ | ----- | ------ | ---- |
+| FT Compressed Regular    | 50    | 400    | 0    |
+| FT Compressed Bold       | 50    | 600    | 0    |
+| FT Compressed CT Regular | 50    | 400    | 50   |
+| FT Compressed CT Bold    | 50    | 600    | 50   |
+| FT Extended Light        | 150   | 300    | 0    |
+| FT Extended Bold         | 150   | 600    | 0    |
 
 > [!note]
 > The FT Compressed presets are available in a custom version of Science Gothic made for the FABTECH brand.
-
-> [!question] Editor
-> 1. FT Compressed CT Bold has the same values as CT Regular (weight 400). Should its weight be 600?
-> 2. Add a one-line definition of CTRS. Most designers won't know the axis.
 
 ## 02.4 Punchout
 The punchout is one of the brand's signature typographic moves. It evokes stamped metal and is the most literal picture of FABTECH as the place where the future meets today. To build it, combine a masked rectangle with Science Gothic set along its top or bottom edge.
 
 For where and how often to use it, see [[#04.2.1 Punchout]].
 
-## 02.5 Overlapping
+## 02.5 Labels and Ornaments
+There is no one way to display a label or when to use ornamentation, but their uses are notable for purposes of consistency. Some suggested label styles are illustrated below.
 
-> [!question] Editor
-> Section is empty. Fill in or remove before release.
+Typographic ornaments usually show up in [[#04.3 Micrographics]], but can extend to other areas of a design. Try to use them for emphasis or to more clearly define an underlying grid structure. A useful example is the triple forward slash(///) — usually used as a separator between labels — creates a subtle echo of the FABTECH logo mark while looking machine-made and futuristic. 
+
+Be mindful of increasing too much visual noise, distracting from the purpose of a design.
 
 ---
 # 03. Photography
@@ -199,11 +192,13 @@ Like the rest of the brand, photography should show off the dramatic, technical,
 
 ## 03.2 Types
 * Technology
+	* When showing technology, keep it focused and uncluttered. Whether small or large, we want to showcase how impressive it is. Favor dramatic lighting and close-up details over comprehensive pulled out shots. Use [[#03.3 Treatments]] to enhance this effect.
 * Show Floor
+	* Large crowds are important and inevitable, but try focusing on small groups and individuals. Highlight interactions between attendees and exhibitors, and always favor faces when possible. A person inside the larger show floor illustrates scale while highlighting the FABTECH's humanity better than crowds walking down aisles. Using vignettes and scrims (see [[#03.3 Treatments]]) can help. 
 * Speakers
-
-> [!question] Editor
-> Add a sentence on each type: what to look for and what to avoid.
+	* Our expert presenters are heroes. They should feel big and important. 
+	* When placed as general photography, presenters should be emoting. A close up on a face or a medium-wide shot of a dramatic gesture will always work better than a person at a podium.
+	* When working with headshots or portraits, presenters should be cutout from their backgrounds and placed on top of other design elements. Try to keep head sizes similar and stick to a treatment strength. To deal with differences in formats, resolutions, and qualities, it may be necessary to desaturate the image and apply a heavy gradient.
 
 ## 03.3 Treatments
 To create a cohesive look across all FABTECH photography, we have a layered filter effect you can add to any photo. Unlike duotones or other heavy-handed treatments, it isn't one-size-fits-all. Tweak every part of it for the use case.
@@ -216,12 +211,9 @@ To create a cohesive look across all FABTECH photography, we have a layered filt
 ### 03.3.1 Elements and Layers
 * **Film grain:** Adds a consistent texture that keeps imagery feeling tangible. See [[#04.1.1 Film Grain]].
 * **Light streaks:** A subtle, venetian blind–like effect based on the FABTECH logo mark. Adds movement or drama. See [[#04.1.2 Light Streaks]].
-* **Gradients:** A radial gradient overlay that emphasizes part of the image. Most of the time it reads as a subtle vignette or "hot spot," but it's sometimes acceptable to
+* **Gradients:** A radial gradient overlay that emphasizes part of the image. Most of the time it reads as a subtle vignette or "hot spot," but it's sometimes acceptable to apply at maximum intensity (usually to reduce distraction or overcome a low quality base image).
 * **Scrims:** A light or dark vignette that lets text sit on top of the image.
 * **Punchout:** Text either overlaps in from the surrounding layout or punches out of the image. See [[#02.4 Punchout]].
-
-> [!question] Editor
-> The Gradients sentence is unfinished.
 
 ## 03.4 Usage
 * Image with subtle effects applied
@@ -231,7 +223,7 @@ To create a cohesive look across all FABTECH photography, we have a layered filt
 
 ---
 # 04. Supporting Elements
-These detail-oriented elements tie branded material together. They don't replace good design or the core brand elements, and none of them is meant to stand alone. Combined in one system, they're instantly recognizable as FABTECH.
+These detail-oriented elements tie branded material together. They don't replace good design or the core brand elements, and none of them is meant to stand alone. But, combined in one system, they're instantly recognizable as FABTECH.
 
 ## 04.1 Textures & Patterns
 The color palette is the foundation, but you'll rarely see a raw block of color on a finished asset. Layer textures from the library on top. Blended with the palette, they add depth, movement, and physicality.
@@ -250,16 +242,13 @@ Layering several grain textures is fine as long as the effect isn't obvious and 
 Watch the scale. Grain should be the same size across every asset in a composition, and it shouldn't change between pages. The right size is up to you, but a good rule of thumb is to match the grain of the most dominant image. Avoid obvious jumps in grain size between a background and a photo.
 
 ### 04.1.2 Light Streaks
-Streaks of light on a slightly beveled metallic surface, generated by a custom digital shader. Mostly set at a 24° angle, they echo the logo and add a sense of movement.
+Streaks of light on a slightly beveled metallic surface, generated by a custom digital shader. Mostly set at a 24° angle, they echo the logo mark and add a sense of movement.
 
 * Blend mode: Plus Lighter, Screen, or Overlay
 * Opacity: 5–50%
 * Always over a color or gradient background, never on their own
 
 Light streaks come as static images, reactive (interactive) textures, or video with subtle movement. In fully interactive contexts, the user should feel like their device is tilting the surface that reflects the light. In video, use them as wipes, transitions, or backgrounds to keep momentum.
-
-> [!question] Editor
-> Is 24° the angle from the logo mark? If so, say so here and label it in the Logo section.
 
 ### 04.1.3 Metals
 A set of predefined close-up photographs of metal. They give flat color the look of formed metal.
@@ -270,7 +259,7 @@ A set of predefined close-up photographs of metal. They give flat color the look
 
 Most metals are fairly desaturated. The color that remains adds realism.
 
-You can blend several metals together for texture, but keep one dominant so the surface still reads as a real, physical material.
+You can blend several metals together for added texture, but keep one dominant so the surface still reads as a real, physical material.
 
 ### 04.1.4 Stamped F Pattern
 A digitally created texture, mostly used as a mask. Use it only on backgrounds, and sparingly.
@@ -302,12 +291,9 @@ Use it to anchor typography treatments. As indicia or a "bug" (a small mark like
 Never use it as the dominant element or in place of the FABTECH logo.
 
 ### 04.2.4 Date Lockup
-A standard way to display the upcoming show's dates, stacked in alternating styles of Science Gothic. It's another recognizable piece of the FABTECH brand.
+A standard way to display the upcoming show's dates, stacked in alternating styles of Science Gothic (FT Extended Regular and Compressed Light). It's another recognizable piece of the FABTECH brand.
 
 Like the ISO F, its formatting adds a sense of futurism to a composition, especially when it's paired with the ISO F or set inside a Micrographic.
-
-> [!question] Editor
-> Which Science Gothic presets does the lockup alternate between?
 
 ### 04.2.5 Details Lockup
 Combines the ISO F, Date Lockup, and show location in a readout-style label, turning routine information into a branded element.
@@ -322,7 +308,7 @@ Inspired by technical manuals, schematics, and machine readouts, Micrographics b
 
 These graphics didn't start out as an aesthetic, but they're now so common that people instantly read them as something manufactured. We put that association to work.
 
-We call them Micrographics. You may know them as "bugs," "indicia," "regulatory/compliance marks," "industrial microcopy," or "strange small text I never read." Whatever the name, they look like highly structured, utilitarian, densely packed information. They often contain grids, low-detail icons, QR codes or barcodes, and punctuation used as structure.
+We call them Micrographics. You may know them as "bugs," "indicia," "regulatory/compliance marks," "industrial microcopy," or "strange small text I never read." Whatever the name, they look like highly structured, utilitarian, densely packed information. They often contain grids, low-detail icons, QR codes or barcodes, and typography used as structure.
 
 For construction, see [[#05.3 Micrographics|Layout: Micrographics]].
 
@@ -333,6 +319,7 @@ The brand toolkit includes pre-made elements and layouts for building Micrograph
 
 They work best for:
 * **Highlighting data.** Large numbers next to more detailed text. Tip: include leading or trailing zeroes.
+* **Callouts.** 
 * **Time, date, and place.** Aligning three things on a grid always works. Tip: include latitude and longitude when it isn't distracting.
 * **Feature or technology breakdowns.** A good place to use icons in a structured way. Tip: use filled and unfilled circles to show importance.
 * **Tabular data.** Extra formatting gives a table more life. Tip: include icons and focus on alignment.
@@ -342,9 +329,7 @@ To be announced.
 
 ## 04.5 Usage
 * Don't:
-	* Watermarks
-* Do:
-	* Detail
+	* Use Brand Elements as faded backdrops or watermarks. They're appearance should be obvious and purposeful.
 
 > [!question] Editor
 > Which elements does this Usage section cover? Expand "Watermarks" and "Detail" into short rules (for example, "Don't use the Stamped F as a watermark").
@@ -359,9 +344,6 @@ General rules:
 * **One dominant graphic.** Use one dominant graphic per piece, with lots of smaller details around it. The difference in size makes the large element feel even bigger.
 * **Columns.** Structure information in columns, then pay off that structure by repeating it later.
 * **Spill.** Let text spill across backgrounds. Keep contrast in mind, and keep visual interest and hierarchy clear.
-
-??: Future meets today
-
 ## 05.2 Grid
 The grid gives typography and other elements a structured, consistent framework. It adapts to many formats while keeping designs precise across communications.
 
@@ -371,8 +353,7 @@ The grid gives typography and other elements a structured, consistent framework.
 3. Divide each half into three rows.
 4. Divide the two middle rows into thirds. Do the same for the top and bottom rows.
 
-> [!question] Editor
-> I turned this into steps from the original wording. Please confirm step 4 matches your intent. A diagram will help most here.
+> Diagram
 
 ### 05.2.2 Adding a Sidebar for Offsets
 Some designs need extra alignment points on the sides. In editorial designs, this can be an area for callouts and sidebars. In hero-scale compositions, headlines and images might need slightly offset alignments, especially with the [[#02.4 Punchout|punchout]].
@@ -386,6 +367,8 @@ To do this, build a compound grid that offsets and subdivides the outside column
 3. Divide the rectangle into three equal parts.
 4. Place guides at the rectangle's sides.
 
+> Diagram
+
 ### 05.2.3 Margins and Gutters
 Margins separate content from the outside edge of a layout. Gutters separate columns and rows. Gutters should relate to margins and run smaller; half the margin is a good place to start.
 
@@ -394,16 +377,15 @@ Most FABTECH layouts use fairly small, uniform margins, since we often align ite
 **Suggested margins by layout width**
 
 | Layout width | Margin |
-| --- | --- |
-| Under 4" | 6 pt |
-| 4"–6" | 12 pt |
-| 6"–24" | 24 pt |
-| 24"–36" | 48 pt |
-| Over 36" | 96 pt |
+| ------------ | ------ |
+| Under 4"     | 6 pt   |
+| 4"–6"        | 12 pt  |
+| 6"–24"       | 24 pt  |
+| 24"–36"      | 48 pt  |
+| Over 36"     | 96 pt  |
 
-> [!question] Editor
-> 1. The ranges share endpoints (a 6" piece fits two rows). Say which way boundaries round.
-> 2. Web and digital designers will want pixel equivalents or a rule for screens.
+> [!NOTE]
+> In digital pieces, it's often best to use margins based on screen size and typography (rems or rlh units).
 
 ### 05.2.4 Baseline
 Aligning text and graphics to a consistent baseline is always encouraged. It keeps layouts neat and adds expected polish.
@@ -411,7 +393,19 @@ Aligning text and graphics to a consistent baseline is always encouraged. It kee
 A multiple of the margin often makes a useful baseline, but it matters more that the baseline suits the typography. Your type's leading should sit on the baseline, so a multiple of your body copy's leading is a good place to start. Consider half steps for more flexibility.
 
 ## 05.3 Micrographics
-* Construction
+Micrographics do not need to follow the greater layout rules, and should be constructed in isolation. Think of them as small modules or stickers that are added to a layout after the fact. To retain some consistency and create a starting point, here are some basic rules.
+#### Grid and Alignment
+Determine where your micrographic will be placed first and use that size as your starting point. From there use a square grid —  5/10pt (4/8px) is a good place to start. Your grid's size should determine everything from font size and leading to spacing. 
+
+Align everything to the grid and anchor elements to defined structures. Including small elements at grid intersections and corners is a good way to define a space.
+#### Typography
+Font sizes should be restricted to fewer than three sizes (try aiming for one) and work best when set at a multiple of the grid. If more leading is needed, subtract a half point/pixel. Always use the grid as your baseline. Large, singular typography should fill grid units so their alignment with other elements is obvious.
+
+Typically, labels have extra tracking and rarely differentiated by weight. Differentiate with size, casing (all-caps vs sentence case), typography, and borders/backgrounds. 
+#### Lines, icons and ornaments
+Micrographics should look precise and as though they were ready to be etched or screen printed on tiny surfaces. Maintain similar line weights throughout (usually .5pt or 1px or match the font weight) and use low-detail, high-contrast iconography. 
+
+Use lines and typographic ornamentation to define a space, point to a detail, or highlight a difference. A barcode, QR matrix, orientation arrow, or registration mark can be used for aesthetics, but make sure there's some reference to real functionality.
 
 ---
 # 06. Examples

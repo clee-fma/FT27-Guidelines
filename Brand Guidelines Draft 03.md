@@ -131,41 +131,6 @@ Each family has a distinct role, but small moments of playful variety are encour
 ## 02.3 Usage
 Leading below is given as space added to the type size. "+2–5 pt" on 10 pt type means 12–15 pt leading.
 
-### 02.3.1 Hierarchy
-* **Heroes**
-	* Very large and punchy, like a movie poster. It's not unusual for heroes to be 10 times the size of the body text.
-	* Can be set in two sizes for emphasis and scale. Set the supporting text 40–65% smaller.
-	* Font:
-		* Large text: Science Gothic FT Compressed Bold
-		* Supporting text: Science Gothic FT Compressed CT Regular
-	* Case: All caps
-	* Alignment: To the grid, or left
-	* Tracking: −20 (−0.02em)
-* **Section Headings**
-	* Font: Satoshi Variable Medium or Black, or Science Gothic FT Compressed Bold
-	* Case: Title case
-	* Alignment: Usually left; centered if necessary
-	* Tracking: Satoshi −8 (−0.008em); Science Gothic −10 (−0.01em)
-	* Leading: Tight, -3 to +3 pt
-* **Labels, Kickers, Eyebrows, and Citations**
-	* Typically set very small, one or two lines of short text
-	* Font: Space Mono or Satoshi Variable, Regular or Bold
-	* Alternative: Science Gothic FT Extended Light
-	* Case: All caps
-	* Alignment: Left
-	* Tracking: 100 (0.1em)
-	* Leading: +2–5 pt
-* **Body Copy**
-	* Plain, with a high priority on legibility
-	* Font: Satoshi Variable, Regular or Medium
-	* Alignment: Left
-	* Tracking: −3 to +5 (−0.003em to 0.005em)
-	* Leading: +3–5 pt
-* **UI, Data, and Micrographics**
-	* Similar to labels, with more focus on alignment and density
-	* Font: Satoshi Variable or Space Mono, in whatever weight reads best
-	* Alignment: Any, even justified
-	* Leading: +1–3 pt
 ### 02.3.2 Variable Fonts
 Science Gothic and Satoshi Variable are variable fonts. Instead of a fixed set of weights, you can set any value along a range (weight usually runs 100–900).
 
@@ -185,6 +150,41 @@ Science Gothic has four variable axes: slant, width, weight, and CTRS (contrast)
 > [!note]
 > The FT Compressed presets are available in a custom version of Science Gothic made for the FABTECH brand.
 
+### 02.3.1 Hierarchy
+* **Heroes**
+	* Very large and punchy, like a movie poster. It's not unusual for heroes to be 10 times the size of the body text.
+	* Can be set in two sizes for emphasis and scale. Set the supporting text 40–65% smaller.
+	* Font:
+		* Large text: Science Gothic FT Compressed Bold
+		* Supporting text: Science Gothic FT Compressed CT Regular
+	* Case: All caps
+	* Alignment: To the grid, or left
+	* Tracking: −20 (−0.02em)
+* **Section Headings**
+	* Font: Satoshi Variable Medium or Black, or Science Gothic FT Compressed Bold
+	* Case: Title case
+	* Alignment: Usually left; centered if necessary
+	* Tracking: Satoshi −8 (−0.008em); Science Gothic −10 (−0.01em)
+	* Leading: Tight, Satoshi +1—Science Gothic -3 to +2 pt
+* **Labels, Kickers, Eyebrows, and Citations**
+	* Typically set very small, one or two lines of short text
+	* Font: Space Mono or Satoshi Variable, Regular or Bold
+	* Alternative: Science Gothic FT Extended Light
+	* Case: All caps
+	* Alignment: Left
+	* Tracking: 100— (0.1em)
+	* Leading: +2–5 pt
+* **Body Copy**
+	* Plain, with a high priority on legibility
+	* Font: Satoshi Variable, Regular or Medium
+	* Alignment: Left
+	* Tracking: −3 to +5 (−0.003em to 0.005em)
+	* Leading: +3–5 pt
+* **UI, Data, and Micrographics**
+	* Similar to labels, with more focus on alignment and density
+	* Font: Satoshi Variable or Space Mono, in whatever weight reads best
+	* Alignment: Any, even justified
+	* Leading: +1–3 pt
 ## 02.4 Punchout
 The punchout is one of the brand's signature typographic moves. It evokes stamped metal and is the most literal picture of FABTECH as the place where the future meets today. To build it, combine a masked rectangle with Science Gothic set along its top or bottom edge.
 

@@ -8,10 +8,15 @@ FABTECH is where things happen. It's the meeting place for the metal manufacturi
 
 The look plays on two things: the tangible, face-to-face meeting, and the nearly sci-fi sense of what's just around the corner. The result could only work at FABTECH. It's bold and dramatic, with precision in every detail. Metallic textures sit under streaks of light, as if the future were just off the canvas. Fine-line iconography evokes machine-level precision. Subtle gradients and vector paths give a sense of momentum and movement.
 
-## 00.2 Mood, Inspiration, and Meaning
+## 00.2 Meaning, Mood, and Inspiration
+
+**The Future Meets Today**
+Each year, FABTECH brings our industry together. The brightest minds in manufacturing collect once a year to present and witness where the industry is today and where it will be in the coming years. FABTECH is the event that straddles the line between what's next and what's available today. 
+
+Through business deals and inspiration in attendee's minds, the show floor literally reflects and creates the future of Metal Forming, Fabricating, Welding, and Finishing.
 
 **Tactility**
-FABTECH's key strength is that it happens in person. The future of manufacturing is something everyone at the show can feel, smell, and hear.
+FABTECH's key strength is that it happens in person. The future of manufacturing is something everyone at the show can feel, smell, and hear. 
 
 **Scale**
 "North America's Largest Metal Forming, Fabricating, Welding & Finishing Event" is more than a tagline. Anyone who has walked the show floor knows FABTECH is huge. It's also comprehensive and full of detail. You'll find enormous machines right beside two people connecting with a simple handshake.
@@ -19,7 +24,16 @@ FABTECH's key strength is that it happens in person. The future of manufacturing
 *?: Amongst the enormous machines, big crowds, and dramatic booths, you can always find two people meeting with a small handshake.
 
 **The Future**
-Metal manufacturing's newest technology, greatest innovations, and latest ideas all come together once a year. Most attendees come to the show to see the technology our exhibitors have to offer.
+Metal manufacturing's newest technology, greatest innovations, and latest ideas all come together once a year. Most attendees come to the show to see the latest technology our exhibitors have to offer.
+
+**Movie Posters**
+Like FABTECH, cinema is a series of events. Movie posters, especially from the 70s and 80s, reflect the bold, large-scale drama we want to convey. Think huge, singular type supported by smaller, dense blocks with some standardized regulatory logos.
+
+**Art Deco and Retro-Futurism**
+Capturing a spirit of awe and optimism, the early 20th century saw artists and architects embrace industry at massive scale. In the 1980s, another vision of the future, one filled with screens came into fashion. Regardless of era, both are still recognizable shorthands for everything "future." 
+
+**Modernism and The International Style**
+Bringing the other inspirations together under one umbrella may seem contradictory, but Modernism's focus on utility and organization is the key. Big, stylized typography with purposeful, structured white space, and an emphasis on hierarchy keeps designs cohesive. It's the backbone that holds everything up.
 
 ## 00.3 Logo
 The FABTECH logo is unchanged from previous years, and so are its clearance and contrast rules. It appears here for reference and to point out the angles of the mark, which later sections refer to.

@@ -198,46 +198,6 @@ Typographic ornaments usually show up in [[#04.3 Micrographics]], but they can a
 Don't let ornaments add so much noise that they distract from what the design needs to say.
 
 ---
-# 03. Photography
-## 03.1 Overview
-Photography takes FABTECH out of the abstract and makes it real.
-
-Like the rest of the brand, photography should show off the dramatic, technical, futuristic innovation at the show. Single-focus shots with a shallow depth of field are our sweet spot. Sometimes that's an extreme close-up of a laser cutting sheet metal. Other times, it's a keynote speaker mid-presentation.
-
-## 03.2 Types
-**Technology**
-Keep it focused and uncluttered. Whether the machine is small or large, show how impressive it is. Favor dramatic lighting and close-up details over wide, pulled-back shots. [[#03.3 Treatments|Treatments]] can push the effect further.
-
-**Show Floor**
-Big crowds are part of the show, but focus on small groups and individuals. Highlight interactions between attendees and exhibitors, and favor faces whenever possible. One person on the vast show floor shows scale and FABTECH's human side better than crowds walking down an aisle. Vignettes and scrims (see [[#03.3.1 Elements and Layers]]) can help.
-
-**Speakers**
-Our expert presenters are the stars, and they should feel big and important.
-* **In general photography,** presenters should be emoting. A close-up of a face or a medium-wide shot of a dramatic gesture always beats a person standing at a podium.
-* **In headshots and portraits,** cut presenters out of their backgrounds and place them on top of other design elements. Keep head sizes similar and use the same treatment strength across a set. Headshots arrive in different formats, resolutions, and quality, so you may need to desaturate them and apply a heavy gradient to make them match.
-
-## 03.3 Treatments
-To create a cohesive look across all FABTECH photography, we have a layered filter effect you can add to any photo. Unlike duotones or other heavy-handed treatments, it isn't one-size-fits-all. Tweak every part of it for the use case.
-
-* **Cinematic.** We're aiming for cinematic photography with some texture. Think '70s and '80s movie posters.
-* **Consistent tone.** Color tones should be similar across photos. Shadows stay roughly the same, and a gradient "wash" goes over everything.
-* **Lifted shadows.** The darkest parts of the image should be *slightly* gray. That keeps images consistent and lets us tint the shadows with our palette, so photos blend into the surrounding design.
-* **Never phone-like.** Photos should never look like they were taken on a phone, even if they were. Modern phone photos are overly bright, high-contrast, and extremely saturated, and they flatten shadows. We're aiming for the opposite.
-
-### 03.3.1 Elements and Layers
-* **Film grain:** Adds a consistent texture that keeps imagery feeling tangible. See [[#04.1.1 Film Grain]].
-* **Light streaks:** A subtle, venetian blind–like effect based on the FABTECH logo mark. Adds movement or drama. See [[#04.1.2 Light Streaks]].
-* **Gradients:** A radial gradient overlay that emphasizes part of the image. Most of the time it reads as a subtle vignette or "hot spot," but it's sometimes acceptable to apply it at full intensity, usually to reduce distractions or rescue a low-quality photo.
-* **Scrims:** A light or dark vignette that lets text sit on top of the image.
-* **Punchout:** Text either overlaps in from the surrounding layout or punches out of the image. See [[#02.4 Punchout]].
-
-## 03.4 Usage
-* Image with subtle effects applied
-* Image with a strong gradient
-* Punchout image with a scrim
-* Avoid: Strong film grain with overly obvious light streaks
-
----
 # 04. Supporting Elements
 These detail-oriented elements tie branded material together. They don't replace good design or the core brand elements, and none of them is meant to stand alone. But combined in one system, they're instantly recognizable as FABTECH.
 
@@ -352,6 +312,46 @@ To be announced.
 ## 04.5 Usage
 * Don't:
 	* Use supporting elements as faded backdrops or watermarks. They should look obvious and purposeful.
+
+---
+# 03. Photography
+## 03.1 Overview
+Photography takes FABTECH out of the abstract and makes it real.
+
+Like the rest of the brand, photography should show off the dramatic, technical, futuristic innovation at the show. Single-focus shots with a shallow depth of field are our sweet spot. Sometimes that's an extreme close-up of a laser cutting sheet metal. Other times, it's a keynote speaker mid-presentation.
+
+## 03.2 Types
+**Technology**
+Keep it focused and uncluttered. Whether the machine is small or large, show how impressive it is. Favor dramatic lighting and close-up details over wide, pulled-back shots. [[#03.3 Treatments|Treatments]] can push the effect further.
+
+**Show Floor**
+Big crowds are part of the show, but focus on small groups and individuals. Highlight interactions between attendees and exhibitors, and favor faces whenever possible. One person on the vast show floor shows scale and FABTECH's human side better than crowds walking down an aisle. Vignettes and scrims (see [[#03.3.1 Elements and Layers]]) can help.
+
+**Speakers**
+Our expert presenters are the stars, and they should feel big and important.
+* **In general photography,** presenters should be emoting. A close-up of a face or a medium-wide shot of a dramatic gesture always beats a person standing at a podium.
+* **In headshots and portraits,** cut presenters out of their backgrounds and place them on top of other design elements. Keep head sizes similar and use the same treatment strength across a set. Headshots arrive in different formats, resolutions, and quality, so you may need to desaturate them and apply a heavy gradient to make them match.
+
+## 03.3 Treatments
+To create a cohesive look across all FABTECH photography, we have a layered filter effect you can add to any photo. Unlike duotones or other heavy-handed treatments, it isn't one-size-fits-all. Tweak every part of it for the use case.
+
+* **Cinematic.** We're aiming for cinematic photography with some texture. Think '70s and '80s movie posters.
+* **Consistent tone.** Color tones should be similar across photos. Shadows stay roughly the same, and a gradient "wash" goes over everything.
+* **Lifted shadows.** The darkest parts of the image should be *slightly* gray. That keeps images consistent and lets us tint the shadows with our palette, so photos blend into the surrounding design.
+* **Never phone-like.** Photos should never look like they were taken on a phone, even if they were. Modern phone photos are overly bright, high-contrast, and extremely saturated, and they flatten shadows. We're aiming for the opposite.
+
+### 03.3.1 Elements and Layers
+* **Film grain:** Adds a consistent texture that keeps imagery feeling tangible. See [[#04.1.1 Film Grain]].
+* **Light streaks:** A subtle, venetian blind–like effect based on the FABTECH logo mark. Adds movement or drama. See [[#04.1.2 Light Streaks]].
+* **Gradients:** A radial gradient overlay that emphasizes part of the image. Most of the time it reads as a subtle vignette or "hot spot," but it's sometimes acceptable to apply it at full intensity, usually to reduce distractions or rescue a low-quality photo.
+* **Scrims:** A light or dark vignette that lets text sit on top of the image.
+* **Punchout:** Text either overlaps in from the surrounding layout or punches out of the image. See [[#02.4 Punchout]].
+
+## 03.4 Usage
+* Image with subtle effects applied
+* Image with a strong gradient
+* Punchout image with a scrim
+* Avoid: Strong film grain with overly obvious light streaks
 
 ---
 # 05. Layout

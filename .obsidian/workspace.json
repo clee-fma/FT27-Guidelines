@@ -41,16 +41,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Brand Guidelines Draft 03.md",
+                "file": "Brand Guidelines Draft 01.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Brand Guidelines Draft 03"
+              "title": "Brand Guidelines Draft 01"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -241,13 +240,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "60e566e452bd41a6",
+  "active": "950349bca6288e8d",
   "lastOpenFiles": [
-    "colors.json.md",
+    "Brand Guidelines Draft 01.md",
     "Brand Guidelines Draft 03.md",
+    "colors.json.md",
     "2026-12-17.md",
     "Brand Guidelines Draft 02.md",
-    "Brand Guidelines Draft 01.md",
     "CONTEXT.md",
     "README.md",
     "Files.base"

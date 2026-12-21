@@ -24,7 +24,7 @@ Metal manufacturing's newest technology, greatest innovations, and latest ideas 
 ## 00.3 Logo
 The FABTECH logo is unchanged from previous years, and so are its clearance and contrast rules. It appears here for reference and to point out the angles of the mark, which later sections refer to.
 
-Fig. 01 (Logo on a gridded plane): The angles of the logo mark (24° and 53°) are echoed throughout the brand.
+Fig. 01 (Logo on a gridded plane): The angles of the logo mark (24° and 57°) are echoed throughout the brand.
 
 ---
 # 01. Color

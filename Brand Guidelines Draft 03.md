@@ -146,7 +146,7 @@ Leading below is given as space added to the type size. "+2–5 pt" on 10 pt typ
 	* Case: Title case
 	* Alignment: Usually left; centered if necessary
 	* Tracking: Satoshi −8 (−0.008em); Science Gothic −10 (−0.01em)
-	* Leading: Tight, +0–3 pt
+	* Leading: Tight, -3 to +3 pt
 * **Labels, Kickers, Eyebrows, and Citations**
 	* Typically set very small, one or two lines of short text
 	* Font: Space Mono or Satoshi Variable, Regular or Bold

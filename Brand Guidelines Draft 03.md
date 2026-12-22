@@ -198,7 +198,7 @@ Typographic ornaments usually show up in [[#03.3 Micrographics]], but they can a
 Don't let ornaments add so much noise that they distract from what the design needs to say.
 
 ---
-# 03. Supporting Elements
+# 03. Visual Devices
 These detail-oriented elements tie branded material together. They don't replace good design or the core brand elements, and none of them is meant to stand alone. But combined in one system, they're instantly recognizable as FABTECH.
 
 ## 03.1 Textures & Patterns

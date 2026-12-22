@@ -293,13 +293,11 @@ We call them Micrographics. You may know them as "bugs," "indicia," "regulatory/
 For construction, see [[#05.3 Micrographics|Layout: Micrographics]].
 
 ### 03.3.2 Usage
-Think of a Micrographic as a miniature layout inside the larger one. Give it its own grid and hierarchy (nods to alignments in the larger layout are encouraged), and place it like a pre-made image.
-
 The brand toolkit includes pre-made elements and layouts for building Micrographics, but find the solution that works best for your project.
 
 They work best for:
 * **Highlighting data.** Large numbers next to more detailed text. Tip: include leading or trailing zeroes.
-* **Callouts.**
+* **Callouts.** Sidebars and editorial notes. Tip: use horizontal lines to define the space and divide information.
 * **Time, date, and place.** Aligning three things on a grid always works. Tip: include latitude and longitude when it isn't distracting.
 * **Feature or technology breakdowns.** A good place to use icons in a structured way. Tip: use filled and unfilled circles to show importance.
 * **Tabular data.** Extra formatting gives a table more life. Tip: include icons and focus on alignment.
@@ -322,13 +320,14 @@ Photography takes FABTECH out of the abstract and makes it real.
 Like the rest of the brand, photography should show off the dramatic, technical, futuristic innovation at the show. Single-focus shots with a shallow depth of field are our sweet spot. Sometimes that's an extreme close-up of a laser cutting sheet metal. Other times, it's a keynote speaker mid-presentation.
 
 ## 04.2 Types
-**Technology**
+
+### 04.2.1 Technology
 Keep it focused and uncluttered. Whether the machine is small or large, show how impressive it is. Favor dramatic lighting and close-up details over wide, pulled-back shots. [[#04.3 Treatments|Treatments]] can push the effect further.
 
-**Show Floor**
+### 04.2.2 Show Floor
 Big crowds are part of the show, but focus on small groups and individuals. Highlight interactions between attendees and exhibitors, and favor faces whenever possible. One person on the vast show floor shows scale and FABTECH's human side better than crowds walking down an aisle. Vignettes and scrims (see [[#04.3.1 Elements and Layers]]) can help.
 
-**Speakers**
+### 04.2.3 Speakers
 Our expert presenters are the stars, and they should feel big and important.
 * **In general photography,** presenters should be emoting. A close-up of a face or a medium-wide shot of a dramatic gesture always beats a person standing at a podium.
 * **In headshots and portraits,** cut presenters out of their backgrounds and place them on top of other design elements. Keep head sizes similar and use the same treatment strength across a set. Headshots arrive in different formats, resolutions, and quality, so you may need to desaturate them and apply a heavy gradient to make them match.
@@ -417,6 +416,8 @@ A multiple of the margin often makes a useful baseline, but it matters more that
 Micrographics don't follow the main layout rules. Build each one on its own, like a small module or sticker added to the layout after the fact. These basic rules keep them consistent and give you a starting point.
 
 ### 05.3.1 Grid and Alignment
+Think of a Micrographic as a miniature layout inside the larger one. Give it its own grid and hierarchy (nods to alignments in the larger layout are encouraged), and place it like a pre-made image.
+
 Decide where the Micrographic will sit first, and use that size as your starting point. Then build a square grid; 5 or 10 pt (4 or 8 px) is a good place to start. The grid size sets everything else, from font size and leading to spacing.
 
 Align everything to the grid and anchor elements to defined structures. Small elements at grid intersections and corners help define the space.

@@ -188,7 +188,7 @@ Science Gothic has four variable axes: slant, width, weight, and CTRS (contrast)
 ## 02.4 Punchout
 The punchout is one of the brand's signature typographic moves. It evokes stamped metal and is the most literal picture of FABTECH as the place where the future meets today. To build it, combine a masked rectangle with Science Gothic set along its top or bottom edge.
 
-For where and how often to use it, see [[#03.2.1 Punchout]].
+For where and how often to use it, see [[#03.2.2 Punchout]].
 
 ## 02.5 Labels and Ornaments
 There's no single right way to style a label or use ornaments, but a few patterns keep things consistent. Some suggested label styles are shown below. For type specs, see Labels in [[#02.3.1 Hierarchy]].
@@ -247,17 +247,18 @@ A single FABTECH year produces an enormous variety of marketing material: brochu
 
 These branded elements keep materials cohesive while leaving room for flexibility.
 
-### 03.2.1 Punchout
-A masking treatment used only on heroes and backgrounds. It's less an element than a typography treatment (see [[#02.4 Punchout]] for construction).
 
-Use it sparingly. Never more than once per page, and rarely on back-to-back pages.
-
-### 03.2.2 Glowing F
+### 03.2.1 Glowing F
 A standalone graphic that shows the FABTECH logo mark as a light-filled void with a built-in glow. Use it alone on minimalist pieces, over a textured background, so it looks like it's emerging from or sunken into the surface.
 
 It works well for "coming soon" ads and quiet moments in a larger set of collateral, like banners, booth panels, or video bumpers. Never use it in place of the main FABTECH logo.
 
 The asset comes in three parts (the F, outer glow, and inner glow) to make layering easier. Set the glows with appropriate blend modes, and adjust opacity if needed.
+
+### 03.2.2 Punchout
+A masking treatment used only on heroes and backgrounds. It's less an element than a typography treatment (see [[#02.4 Punchout]] for construction).
+
+Use it sparingly. Never more than once per page, and rarely on back-to-back pages.
 
 ### 03.2.3 ISO F
 A futuristic graphic of the FABTECH logo mark in isometric perspective, extruded and outlined.
@@ -424,9 +425,6 @@ Align everything to the grid and anchor elements to defined structures. Small el
 Use no more than two font sizes (one is better), and set them at multiples of the grid. If you need more leading, drop the font size by half a point (or pixel). Always use the grid as your baseline. Large, single words or numbers should fill whole grid units so their alignment with other elements is obvious.
 
 Labels usually get extra tracking and are rarely set apart by weight. Differentiate them with size, case (all caps or sentence case), typeface, and borders or backgrounds.
-
-> [!question] Editor
-> I read "If more leading is needed, subtract a half point/pixel" as shrinking the type, not the leading. Confirm.
 
 ### 05.3.3 Lines, Icons, and Ornaments
 Micrographics should look precise, as if they're ready to be etched or screen printed on a tiny surface. Keep line weights consistent (usually 0.5 pt or 1 px, or matched to the font weight), and use low-detail, high-contrast icons.
